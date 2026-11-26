@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/custom_miatoll.mk
+    $(LOCAL_DIR)/shinkai_miatoll.mk

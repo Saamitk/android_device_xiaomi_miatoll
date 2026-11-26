@@ -19,7 +19,7 @@ $(call inherit-product, device/xiaomi/miatoll/device.mk)
 TARGET_SCREEN_HEIGHT := 2400
 TARGET_SCREEN_WIDTH := 1080
 
-PRODUCT_NAME := custom_miatoll
+PRODUCT_NAME := shinkai_miatoll
 PRODUCT_DEVICE := miatoll
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Redmi
@@ -52,3 +52,4 @@ BYPASS_CHARGE_SUPPORTED := true
 # Flags
 TARGET_INCLUDES_OEM_App := true
 TARGET_INCLUDES_DolbyVision := true
+SHINKAI_MAINTAINER := saamitk

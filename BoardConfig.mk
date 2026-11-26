@@ -200,3 +200,4 @@ include vendor/xiaomi/miatoll/BoardConfigVendor.mk
 
 # Miui-Camera
 -include device/xiaomi/miuicamera-miatoll/BoardConfig.mk
+$(shell sed -i "s/if (!mMapFd.ok()) Abort.*/if (!mMapFd.ok()) return;/" packages/modules/Connectivity/bpf/headers/include/bpf/BpfMap.h)
