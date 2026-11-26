@@ -389,3 +389,8 @@ PRODUCT_PACKAGES += \
 
 # Inherit proprietary targets
 $(call inherit-product, vendor/xiaomi/miatoll/miatoll-vendor.mk)
+
+# Miui-Camera
+$(call inherit-product-if-exists, device/xiaomi/miuicamera-miatoll/device.mk)
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+PRODUCT_SOONG_NAMESPACES += hardware/qcom-caf/wlan hardware/qcom-caf/wlan/qcwcn hardware/qcom/wlan
