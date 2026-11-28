@@ -375,3 +375,6 @@ $(call inherit-product, vendor/xiaomi/miatoll/miatoll-vendor.mk)
 
 # Miui-Camera
 $(call inherit-product-if-exists, device/xiaomi/miuicamera-miatoll/device.mk)
+TARGET_SUPPORTS_DOVI := true
+$(call inherit-product, vendor/dolby/dolby-setup.mk)
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
