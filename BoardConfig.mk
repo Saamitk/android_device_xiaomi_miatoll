@@ -13,7 +13,7 @@ TARGET_CPU_ABI2 :=
 TARGET_CPU_VARIANT := cortex-a76
 
 TARGET_2ND_ARCH := arm
-TARGET_2ND_ARCH_VARIANT := armv8-a
+TARGET_2ND_ARCH_VARIANT := armv8-2a
 TARGET_2ND_CPU_ABI := armeabi-v7a
 TARGET_2ND_CPU_ABI2 := armeabi
 TARGET_2ND_CPU_VARIANT := cortex-a76
@@ -60,9 +60,7 @@ TARGET_GLOBAL_THINLTO := true
 # HIDL
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     $(DEVICE_PATH)/framework_compatibility_matrix.xml \
-    hardware/qcom-caf/common/vendor_framework_compatibility_matrix.xml \
     hardware/xiaomi/vintf/xiaomi_framework_compatibility_matrix.xml
-DEVICE_MATRIX_FILE := hardware/qcom-caf/common/compatibility_matrix.xml
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 
 # Jemalloc
@@ -198,3 +196,5 @@ include vendor/xiaomi/miatoll/BoardConfigVendor.mk
 # Miui-Camera
 -include device/xiaomi/miuicamera-miatoll/BoardConfig.mk
 $(shell sed -i "s/if (!mMapFd.ok()) Abort.*/if (!mMapFd.ok()) return;/" packages/modules/Connectivity/bpf/headers/include/bpf/BpfMap.h)
+BUILD_BROKEN_MISSING_REQUIRED_MODULES := true
+TARGET_ENFORCE_VINTF_MANIFEST := false

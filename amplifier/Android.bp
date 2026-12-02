@@ -13,17 +13,17 @@ cc_library_shared {
         "tas2562.c",
     ],
 
-    include_dirs: [
+    include_dirs: ["kernel/xiaomi/miatoll/techpack/audio/include/uapi", 
         "external/tinyalsa/include",
         "external/tinycompress/include",
-        "hardware/qcom-caf/sm8150/audio/hal",
-        "hardware/qcom-caf/sm8150/audio/hal/audio_extn",
-        "hardware/qcom-caf/sm8150/audio/hal/msm8974",
+        "vendor/qcom/opensource/audio-hal/primary-hal/hal",
+        "vendor/qcom/opensource/audio-hal/primary-hal/hal/audio_extn",
+        "vendor/qcom/opensource/audio-hal/primary-hal/hal/msm8974",
         "system/media/audio_route/include",
         "system/media/audio_utils/include",
     ],
 
-    header_libs: [
+    header_libs: ["qti_kernel_headers", 
         "libhardware_headers",
         "qti_kernel_headers",
     ],
