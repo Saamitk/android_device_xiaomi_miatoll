@@ -33,10 +33,10 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 
 #Mistify
 # Set maintainer
-MISTOS_MAINTAINER := KimChi
+MISTOS_MAINTAINER := Saamitk
 
 #Build type
-MIST_BUILD_TYPE := OFFICIAL
+MIST_BUILD_TYPE := UNOFFICIAL
 
 # Enable GMS with mini package
 WITH_GMS := true
