@@ -1,2 +1,4 @@
 # eBPF
 ro.bpf.kver_override=5.10.239
+sys.usb.controller=a600000.dwc3
+persist.sys.usb.ncm_support=true
