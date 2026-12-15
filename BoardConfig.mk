@@ -193,6 +193,6 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 # Inherit proprietary blobs
 include vendor/xiaomi/miatoll/BoardConfigVendor.mk
 
-# Miui-Camera
+# Bpfmap.ro fix
 -include device/xiaomi/miuicamera-miatoll/BoardConfig.mk
 $(shell sed -i "s/if (!mMapFd.ok()) Abort.*/if (!mMapFd.ok()) return;/" packages/modules/Connectivity/bpf/headers/include/bpf/BpfMap.h)
